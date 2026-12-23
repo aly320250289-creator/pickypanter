@@ -1,0 +1,6 @@
+{
+  "name": "PickyPantry - Unified Phase I & II Repository & Web App",
+  "description": "Unified repository and interactive web app for PickyPantry Phase I & II (CNC111 Network and Web Programming Project).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
